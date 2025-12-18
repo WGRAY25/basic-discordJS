@@ -1,0 +1,25 @@
+{
+  "name": "basic-discordjs",
+  "version": "1.0.0",
+  "description": "A very basic discordJS template for github",
+  "homepage": "https://github.com/WGRAY25/basic-discordJS#readme",
+  "bugs": {
+    "url": "https://github.com/WGRAY25/basic-discordJS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WGRAY25/basic-discordJS.git"
+  },
+  "license": "MIT",
+  "author": "Will",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "inquirer": "^13.1.0"
+  }
+}
